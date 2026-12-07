@@ -1,0 +1,2 @@
+# 📕 REGRAS BÁSICAS
+
