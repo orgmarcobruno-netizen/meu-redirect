@@ -14,7 +14,6 @@ site:
           title: F300 ROLEPLAY
           path: f300-roleplay
           default: true
-          draft: true
           content:
             directory: ./f300-roleplay
             language: pt-br
