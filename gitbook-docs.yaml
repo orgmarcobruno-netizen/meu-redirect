@@ -2,24 +2,19 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: F300 RP
   structure:
-    - type: section-group
-      key: section-group-1
-      title: f300
-      draft: true
+    - type: section
+      key: section-1
+      title: F300 ROLEPLAY
+      path: f300-roleplay
+      description: ""
+      default: true
       children:
-        - type: section
-          key: section-1
+        - type: space
+          key: space-1
           title: F300 ROLEPLAY
           path: f300-roleplay
-          description: ""
           default: true
-          children:
-            - type: space
-              key: space-1
-              title: F300 ROLEPLAY
-              path: f300-roleplay
-              default: true
-              draft: true
-              content:
-                directory: ./f300-roleplay
-                language: pt-br
+          draft: true
+          content:
+            directory: ./f300-roleplay
+            language: pt-br
